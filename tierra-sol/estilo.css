@@ -37,3 +37,4 @@ canvas{display:block}
 .chip{flex:none;border:0;border-radius:999px;padding:8px 12px;font-size:14px;font-weight:700;background:rgba(255,255,255,.88);color:#14182e}
 .chip.on{background:#ffb02e;color:#2a1600;box-shadow:0 0 0 2px #fff}
 #rowSize.off,#rowPlace.off{display:none}
+#bStars{position:absolute;right:10px;top:106px}#bStars.off{opacity:.55}

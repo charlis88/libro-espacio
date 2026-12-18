@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <title>La Tierra y el Sol a escala real</title>
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.163.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.163.0/examples/jsm/"}}</script>
-<link rel="stylesheet" href="estilo.css?v=1">
+<link rel="stylesheet" href="estilo.css?v=2">
 </head><body>
 <div id="start">
   <div class="sunIcon"></div>
@@ -19,6 +19,7 @@
   <div id="msg"></div>
   <button class="b sm" id="exit">✖ Salir</button>
   <button class="b sm" id="bMove">📍 Mover</button>
+  <button class="b sm" id="bStars">🌌 Estrellas</button>
   <div id="guide" class="hide"><div id="gIcon">📱</div><div id="gText"></div></div>
   <div id="arrow" class="hide">➤</div>
   <div id="info" class="hide"><div id="infoT"></div><button id="infoX">✕</button></div>
@@ -34,6 +35,7 @@
       <button class="chip" data-size="3">Sol 3 m</button>
       <button class="chip" data-size="10">Sol 10 m</button>
       <button class="chip" data-size="32.8">Tierra 30 cm</button>
+      <button class="chip" data-size="109.2">Tierra 1 m</button>
     </div>
     <div class="row" id="rowPlace">
       <button class="chip on" data-place="piso">⬇️ Piso o mesa</button>
@@ -41,5 +43,5 @@
     </div>
   </div>
 </div>
-<script type="module" src="app.js?v=1"></script>
+<script type="module" src="app.js?v=2"></script>
 </body></html>
